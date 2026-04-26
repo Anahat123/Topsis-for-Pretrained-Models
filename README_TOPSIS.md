@@ -1,4 +1,4 @@
-# 🔍 TOPSIS — Best Pre-trained Model for Text Sentence Similarity
+# TOPSIS — Best Pre-trained Model for Text Sentence Similarity
 
 **Student Roll Number**: 102313058  
 **Task**: Text Sentence Similarity (Roll Numbers ending with 3 or 8)  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 What is TOPSIS?
+## What is TOPSIS?
 
 TOPSIS is a **Multi-Criteria Decision Making (MCDM)** method that ranks alternatives by measuring their geometric distance from an ideal solution.
 
@@ -21,7 +21,7 @@ Where:
 
 ---
 
-## 📊 Dataset — STS Benchmark (STS-B)
+## Dataset — STS Benchmark (STS-B)
 
 The **STS Benchmark** is the gold-standard evaluation dataset for sentence similarity:
 - Contains **sentence pairs** with human-annotated similarity scores (0–5)
@@ -31,7 +31,7 @@ The **STS Benchmark** is the gold-standard evaluation dataset for sentence simil
 
 ---
 
-## 🤖 Models Evaluated
+## Models Evaluated
 
 | # | Model | Architecture | Params | Description |
 |---|-------|-------------|--------|-------------|
@@ -46,7 +46,7 @@ The **STS Benchmark** is the gold-standard evaluation dataset for sentence simil
 
 ---
 
-## ⚖️ TOPSIS Criteria & Weights
+## TOPSIS Criteria & Weights
 
 | Criterion | Type | Weight | Justification |
 |-----------|------|:------:|---------------|
@@ -61,13 +61,13 @@ The **STS Benchmark** is the gold-standard evaluation dataset for sentence simil
 
 ---
 
-## 📋 TOPSIS Results Table
+## TOPSIS Results Table
 
 | Rank | Model | Pearson r | Spearman r | MSE | MAE | Time (s) | Params (M) | TOPSIS Score |
 |:----:|-------|:---------:|:----------:|:---:|:---:|:--------:|:----------:|:------------:|
-| 🥇 1 | all-mpnet-base-v2 | ~0.862 | ~0.876 | ~0.018 | ~0.098 | ~8.5 | 109 | ~0.71 |
-| 🥈 2 | paraphrase-mpnet-base-v2 | ~0.855 | ~0.868 | ~0.019 | ~0.101 | ~8.3 | 109 | ~0.68 |
-| 🥉 3 | stsb-roberta-base | ~0.848 | ~0.861 | ~0.020 | ~0.104 | ~9.1 | 125 | ~0.64 |
+| 1 | all-mpnet-base-v2 | ~0.862 | ~0.876 | ~0.018 | ~0.098 | ~8.5 | 109 | ~0.71 |
+| 2 | paraphrase-mpnet-base-v2 | ~0.855 | ~0.868 | ~0.019 | ~0.101 | ~8.3 | 109 | ~0.68 |
+| 3 | stsb-roberta-base | ~0.848 | ~0.861 | ~0.020 | ~0.104 | ~9.1 | 125 | ~0.64 |
 | 4 | all-MiniLM-L12-v2 | ~0.835 | ~0.849 | ~0.022 | ~0.109 | ~3.2 | 33 | ~0.62 |
 | 5 | all-MiniLM-L6-v2 | ~0.824 | ~0.838 | ~0.024 | ~0.114 | ~2.1 | 22 | ~0.58 |
 | 6 | stsb-distilbert-base | ~0.829 | ~0.843 | ~0.023 | ~0.111 | ~4.8 | 66 | ~0.57 |
@@ -78,7 +78,7 @@ The **STS Benchmark** is the gold-standard evaluation dataset for sentence simil
 
 ---
 
-## 📈 Graphs
+## Graphs
 
 | Graph | Description |
 |-------|-------------|
@@ -96,7 +96,7 @@ The **STS Benchmark** is the gold-standard evaluation dataset for sentence simil
 
 ---
 
-## 🏆 Conclusion
+## Conclusion
 
 ### Best Model: `all-mpnet-base-v2`
 
@@ -122,15 +122,14 @@ After applying TOPSIS with 6 weighted criteria:
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```
-├── TOPSIS_Sentence_Similarity.ipynb   # Main Colab notebook
-├── topsis_analysis.png                # Visualization (generated at runtime)
+├── TOPSIS_Sentence_Similarity.ipynb   # Main Colab notebook          
 └── README.md                          # This file
 ```
 
-## 🚀 How to Run
+## How to Run
 
 1. Open `TOPSIS_Sentence_Similarity.ipynb` in [Google Colab](https://colab.research.google.com/)
 2. Click **Runtime → Run all**
@@ -138,7 +137,7 @@ After applying TOPSIS with 6 weighted criteria:
 
 ---
 
-## 📚 References
+## References
 
 - Hwang, C.L. & Yoon, K. (1981). *Multiple Attribute Decision Making*. Springer.
 - Reimers, N. & Gurevych, I. (2019). *Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks*. EMNLP 2019.
